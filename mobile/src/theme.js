@@ -1,0 +1,37 @@
+export const theme = {
+  colors: {
+    blue: '#1a3a8f',
+    blueMid: '#1e4fc5',
+    blueHdr: '#2451b8',
+    blueLight: '#dce8ff',
+    toggleOn: '#2196F3',
+    bg: '#f2f4f8',
+    white: '#ffffff',
+    border: '#e2e6f0',
+    labelClr: '#888',
+    text: '#1a1a2e',
+    gray: '#f0f0f0',
+    danger: '#dc2626',
+    dangerLight: '#fee2e2',
+    success: '#22c55e',
+  },
+  radius: {
+    card: 12,
+    button: 10,
+    input: 10,
+    modal: 20,
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 20,
+  },
+  fonts: {
+    bold: 'Inter_700Bold',
+    semiBold: 'Inter_600SemiBold',
+    medium: 'Inter_500Medium',
+    regular: 'Inter_400Regular',
+  },
+};
